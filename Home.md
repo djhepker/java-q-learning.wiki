@@ -3,17 +3,20 @@
 ## How do I import this project into my code?
 
 * If using Apache Maven Dependency Manager, import the following:
+
+```xml
 <dependency>
-            <groupId>io.github.djhepker</groupId>
-            <artifactId>jql</artifactId>
-            <version>0.3.1</version>
-            <exclusions>
-                <exclusion>
-                    <groupId>org.slf4j</groupId>
-                    <artifactId>slf4j-api</artifactId>
-                </exclusion>
-            </exclusions>
-        </dependency>
+    <groupId>io.github.djhepker</groupId>
+    <artifactId>jql</artifactId>
+    <version>0.3.1</version>
+    <exclusions>
+        <exclusion>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
+
 
 ## What do I do?
 
