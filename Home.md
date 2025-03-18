@@ -1,5 +1,7 @@
 # Welcome to the Java-Q-learning wiki!
 
+## How do I import this project into my code?
+
 ## What do I do?
 
 Starting out, you should create a helper class and implement AIEnvironment interface to import required methods. This will guide you initially. 
