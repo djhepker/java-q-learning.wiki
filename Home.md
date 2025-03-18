@@ -2,7 +2,7 @@
 
 ## How do I import this project into my code?
 
-* If using Apache Maven Dependency Manager, import the following:
+* If using Apache Maven Dependency Manager, place the following into your pom.xml:
 
 ```xml
 <dependency>
