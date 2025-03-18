@@ -11,7 +11,7 @@
     <version>0.3.1</version>
 </dependency>
 ```
-* If you wish to directly download and use the project, you can retrieve the latest JAR file from the [Releases](https://github.com/djhepker/java-q-learning/packages/2437734) section.<br>
+* If you wish to directly download and use the project, you can retrieve the latest JAR file from the [Releases](https://github.com/djhepker/java-q-learning/packages/2437734) section.<br><br>
 Download ```jql-v0.3.3.jar``` to use the library in your project.<br>
 Optionally, you may also download:<br>
 ```jql-v0.3.3-javadoc.jar``` for documentation.<br>
