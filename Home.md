@@ -15,7 +15,8 @@
 Download ```jql-v0.3.3.jar``` to use the library in your project.<br>
 Optionally, you may also download:<br>
 ```jql-v0.3.3-javadoc.jar``` for documentation.<br>
-```jql-v0.3.3-sources.jar``` if you need the source code.
+```jql-v0.3.3-sources.jar``` if you need the source code.<br>
+Place the .jar file(s) into your classpath, and if necessary, configure your IDE settings.
 
 ## What do I do?
 
