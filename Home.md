@@ -2,6 +2,19 @@
 
 ## How do I import this project into my code?
 
+* If using Apache Maven Dependency Manager, import the following:
+<dependency>
+            <groupId>io.github.djhepker</groupId>
+            <artifactId>jql</artifactId>
+            <version>0.3.1</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.slf4j</groupId>
+                    <artifactId>slf4j-api</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+
 ## What do I do?
 
 Starting out, you should create a helper class and implement AIEnvironment interface to import required methods. This will guide you initially. 
