@@ -40,7 +40,7 @@ To use Agent, you must perform the following:<br>
 <dependency>
     <groupId>io.github.djhepker</groupId>
     <artifactId>jql</artifactId>
-    <version>0.3.1</version>
+    <version>0.4.0</version>
 </dependency>
 ```
 
