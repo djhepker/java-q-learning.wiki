@@ -46,8 +46,8 @@ To use Agent, you must perform the following:<br>
 
 
 * If you wish to directly download and use the project, you can retrieve the latest JAR file from the [Releases](https://github.com/djhepker/java-q-learning/packages/2437734) section:<br><br>
-Download ```jql-v0.3.3.jar``` to use the library in your project.<br>
+Download ```jql-0.4.0.jar``` to use the library in your project.<br>
 Optionally, you may also download:<br>
-```jql-v0.3.3-javadoc.jar``` for documentation.<br>
-```jql-v0.3.3-sources.jar``` if you need the source code.<br>
+```jql-0.4.0-javadoc.jar``` for documentation.<br>
+```jql-0.4.0-sources.jar``` if you need the source code.<br>
 Place the .jar file(s) into your classpath, and if necessary, configure your IDE settings.
